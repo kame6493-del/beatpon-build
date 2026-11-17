@@ -1,0 +1,42 @@
+{
+ "sheep_walk1": [
+  344,
+  293
+ ],
+ "sheep_walk2": [
+  344,
+  293
+ ],
+ "sheep_drowsy": [
+  347,
+  256
+ ],
+ "sheep_jump": [
+  346,
+  304
+ ],
+ "sheep_leap": [
+  347,
+  294
+ ],
+ "sheep_stomp": [
+  344,
+  276
+ ],
+ "sheep_glare": [
+  350,
+  302
+ ],
+ "sheep_sleep": [
+  374,
+  229
+ ],
+ "fence": [
+  1187,
+  699
+ ],
+ "musubi_sleep": [
+  503,
+  344
+ ]
+}

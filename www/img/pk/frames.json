@@ -1,0 +1,39 @@
+{
+ "w": 900,
+ "h": 720,
+ "foot": 700,
+ "cx": 450,
+ "stand": 560,
+ "frames": {
+  "keeper": [
+   "wait",
+   "dive",
+   "hold",
+   "miss"
+  ],
+  "kicker": [
+   "stand",
+   "run",
+   "kick",
+   "sad"
+  ]
+ },
+ "props": {
+  "ball": {
+   "w": 159,
+   "h": 160
+  },
+  "flag_red": {
+   "w": 160,
+   "h": 159
+  },
+  "flag_yellow": {
+   "w": 160,
+   "h": 159
+  },
+  "shadow": {
+   "w": 160,
+   "h": 42
+  }
+ }
+}

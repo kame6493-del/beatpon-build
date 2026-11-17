@@ -1,0 +1,119 @@
+{
+ "w": 700,
+ "h": 780,
+ "foot": 760,
+ "cx": 350,
+ "standH": {
+  "rinka": 668
+ },
+ "frames": {
+  "rinka": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "h1",
+   "ready",
+   "h2",
+   "hit",
+   "h3",
+   "h4",
+   "j1",
+   "finale",
+   "m1",
+   "miss",
+   "m3",
+   "m4",
+   "l1",
+   "l2",
+   "l3",
+   "l4"
+  ],
+  "dolphin": [
+   "idle",
+   "in",
+   "ping",
+   "joy"
+  ]
+ },
+ "sheets": {
+  "rinka_strike4.png": {
+   "fit": 1.0,
+   "iou": 0.923
+  },
+  "rinka_after4.png": {
+   "fit": 1.02,
+   "iou": 0.916
+  },
+  "rinka_miss4.png": {
+   "fit": 1.01,
+   "iou": 0.899
+  },
+  "rinka_listen4.png": {
+   "fit": 1.275,
+   "iou": 0.918
+  }
+ },
+ "sizes": {
+  "angler": [
+   360,
+   286
+  ],
+  "fish": [
+   360,
+   263
+  ],
+  "jelly": [
+   335,
+   339
+  ],
+  "ray": [
+   360,
+   212
+  ],
+  "squid": [
+   360,
+   261
+  ],
+  "turtle": [
+   360,
+   219
+  ],
+  "whale": [
+   360,
+   161
+  ],
+  "dolphin_idle": [
+   420,
+   321
+  ],
+  "dolphin_in": [
+   420,
+   321
+  ],
+  "dolphin_ping": [
+   420,
+   321
+  ],
+  "dolphin_joy": [
+   420,
+   321
+  ],
+  "octopus": [
+   360,
+   335
+  ],
+  "puffer": [
+   360,
+   295
+  ],
+  "seahorse": [
+   247,
+   360
+  ],
+  "whale_big": [
+   720,
+   342
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "w": 900,
+ "h": 820,
+ "foot": 800,
+ "cx": 450,
+ "frames": {
+  "posta": [
+   "hold",
+   "smile",
+   "squeeze",
+   "brace",
+   "miss",
+   "sit"
+  ]
+ },
+ "crop": {
+  "posta": [
+   292,
+   128,
+   396,
+   675
+  ]
+ },
+ "figH": {
+  "posta": 659
+ },
+ "scale": {
+  "posta_hold": 1.0,
+  "posta_smile": 1.0,
+  "posta_squeeze": 1.0,
+  "posta_brace": 1.0,
+  "posta_miss": 1.0,
+  "posta_sit": 1.0
+ }
+}

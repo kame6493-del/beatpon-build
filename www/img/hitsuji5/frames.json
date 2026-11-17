@@ -1,0 +1,37 @@
+{
+ "w": 900,
+ "h": 820,
+ "foot": 800,
+ "cx": 450,
+ "frames": {
+  "musubi": [
+   "wait",
+   "yawn",
+   "rub",
+   "push",
+   "pushok",
+   "miss",
+   "doze"
+  ]
+ },
+ "crop": {
+  "musubi": [
+   218,
+   132,
+   492,
+   671
+  ]
+ },
+ "figH": {
+  "musubi": 637
+ },
+ "scale": {
+  "musubi_wait": 1.0,
+  "musubi_yawn": 1.0,
+  "musubi_rub": 1.0,
+  "musubi_push": 1.0,
+  "musubi_pushok": 1.0,
+  "musubi_miss": 1.0,
+  "musubi_doze": 1.0
+ }
+}

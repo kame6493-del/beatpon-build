@@ -1,0 +1,32 @@
+{
+ "w": 700,
+ "h": 780,
+ "foot": 760,
+ "cx": 350,
+ "frames": {
+  "yoi": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "sready",
+   "sdown",
+   "sup",
+   "smile",
+   "tready",
+   "throw",
+   "follow",
+   "miss"
+  ],
+  "alien": [
+   "wait",
+   "pready",
+   "pon",
+   "todoke"
+  ]
+ },
+ "stand": {
+  "yoi": 671,
+  "alien": 671
+ }
+}

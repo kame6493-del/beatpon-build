@@ -1,0 +1,209 @@
+{
+ "size": [
+  1050,
+  1250
+ ],
+ "foot": [
+  430,
+  1210
+ ],
+ "frames": {
+  "idleA": {
+   "file": "musubi_idleA.png",
+   "tip": [
+    721.6,
+    1163.9
+   ],
+   "blade": [
+    668.4,
+    1121.7
+   ],
+   "scale": 1.0
+  },
+  "idleB": {
+   "file": "musubi_idleB.png",
+   "tip": [
+    722.9,
+    1164.5
+   ],
+   "blade": [
+    670.2,
+    1122.2
+   ],
+   "scale": 0.993
+  },
+  "scoop": {
+   "file": "musubi_scoop.png",
+   "tip": [
+    849.4,
+    1189.3
+   ],
+   "blade": [
+    778.4,
+    1173.3
+   ],
+   "scale": 0.981
+  },
+  "ready": {
+   "file": "musubi_ready.png",
+   "tip": [
+    837.3,
+    890.3
+   ],
+   "blade": [
+    780.4,
+    892.5
+   ],
+   "scale": 0.979
+  },
+  "wind": {
+   "file": "musubi_wind.png",
+   "tip": [
+    100.9,
+    766.4
+   ],
+   "blade": [
+    149.2,
+    775.6
+   ],
+   "scale": 0.965
+  },
+  "throw": {
+   "file": "musubi_throw.png",
+   "tip": [
+    774.0,
+    358.8
+   ],
+   "blade": [
+    745.9,
+    402.4
+   ],
+   "scale": 0.948
+  },
+  "push": {
+   "file": "musubi_push.png",
+   "tip": [
+    861.2,
+    1194.0
+   ],
+   "blade": [
+    802.5,
+    1172.2
+   ],
+   "scale": 0.923
+  },
+  "cheer": {
+   "file": "musubi_cheer.png",
+   "tip": [
+    727.4,
+    368.2
+   ],
+   "blade": [
+    705.1,
+    421.2
+   ],
+   "scale": 0.932
+  },
+  "miss": {
+   "file": "musubi_miss.png",
+   "tip": [
+    758.5,
+    1139.4
+   ],
+   "blade": [
+    715.2,
+    1114.3
+   ],
+   "scale": 0.957
+  },
+  "finale": {
+   "file": "musubi_finale.png",
+   "tip": [
+    722.2,
+    1165.3
+   ],
+   "blade": [
+    675.6,
+    1132.6
+   ],
+   "scale": 1.002
+  },
+  "smile": {
+   "file": "musubi_smile.png",
+   "tip": [
+    717.8,
+    1165.9
+   ],
+   "blade": [
+    671.9,
+    1129.7
+   ],
+   "scale": 0.984
+  },
+  "look": {
+   "file": "musubi_look.png",
+   "tip": [
+    713.5,
+    1165.5
+   ],
+   "blade": [
+    667.1,
+    1130.1
+   ],
+   "scale": 1.002
+  }
+ },
+ "dog": {
+  "ys": 0.14,
+  "frames": {
+   "sit": {
+    "file": "dog_sit.png",
+    "w": 321,
+    "h": 446
+   },
+   "wag": {
+    "file": "dog_wag.png",
+    "w": 353,
+    "h": 446
+   },
+   "jump": {
+    "file": "dog_jump.png",
+    "w": 349,
+    "h": 446
+   },
+   "tilt": {
+    "file": "dog_tilt.png",
+    "w": 308,
+    "h": 446
+   }
+  }
+ },
+ "layout": {
+  "ys": 0.4,
+  "cx": 138,
+  "foot": 764,
+  "eave": [
+   215,
+   276
+  ],
+  "pile": [
+   300,
+   520
+  ],
+  "arrow": [
+   330,
+   580
+  ],
+  "dog": [
+   26,
+   520
+  ],
+  "bar": 168,
+  "bg": [
+   -180,
+   -50,
+   542.7,
+   814.1
+  ]
+ }
+}

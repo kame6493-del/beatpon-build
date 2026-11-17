@@ -1,0 +1,25 @@
+{
+ "w": 900,
+ "h": 800,
+ "foot": 780,
+ "cx": 450,
+ "stand": 640,
+ "frames": {
+  "yoi": [
+   "g1",
+   "g2",
+   "h1",
+   "ready",
+   "hit",
+   "h3",
+   "miss",
+   "finale"
+  ],
+  "posta": [
+   "g1",
+   "h1",
+   "hit",
+   "joy"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "w": 750,
+ "h": 900,
+ "foot": 875,
+ "cx": 375,
+ "standH": 755,
+ "frames": {
+  "posta": [
+   "ready",
+   "hitL",
+   "hitR",
+   "folL",
+   "folR",
+   "back",
+   "smash",
+   "miss",
+   "sad",
+   "joy"
+  ],
+  "pen": [
+   "wait",
+   "swing",
+   "point",
+   "wow"
+  ]
+ },
+ "pen": {
+  "w": 320,
+  "h": 300,
+  "cx": 160,
+  "foot": 300
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "w": 900,
+ "h": 820,
+ "foot": 800,
+ "cx": 450,
+ "frames": {
+  "posta": [
+   "w1",
+   "w2",
+   "w3",
+   "w4",
+   "lurch",
+   "squeeze",
+   "brace",
+   "phew",
+   "wave",
+   "miss",
+   "sit",
+   "sitpeace"
+  ]
+ },
+ "crop": {
+  "posta": [
+   251,
+   46,
+   350,
+   757
+  ]
+ },
+ "figH": {
+  "posta": 836
+ },
+ "scale": {
+  "posta_w1": 0.9,
+  "posta_w2": 0.9,
+  "posta_w3": 0.9,
+  "posta_w4": 0.9,
+  "posta_lurch": 0.8,
+  "posta_squeeze": 0.8,
+  "posta_brace": 0.8,
+  "posta_phew": 0.8,
+  "posta_wave": 0.8,
+  "posta_miss": 0.8,
+  "posta_sit": 0.8,
+  "posta_sitpeace": 0.8
+ },
+ "seats": [
+  {
+   "imgs": [
+    "seat_granny_0.png",
+    "seat_granny_1.png"
+   ],
+   "ar": 0.4541,
+   "x": 40
+  },
+  {
+   "imgs": [
+    "seat_sleeper_0.png",
+    "seat_sleeper_1.png"
+   ],
+   "ar": 0.4497,
+   "x": 322
+  }
+ ],
+ "fist": {
+  "w1": [
+   344,
+   105
+  ],
+  "w2": [
+   344,
+   113
+  ],
+  "w3": [
+   338,
+   107
+  ],
+  "w4": [
+   339,
+   114
+  ],
+  "lurch": [
+   335,
+   131
+  ],
+  "squeeze": [
+   367,
+   121
+  ],
+  "brace": [
+   435,
+   90
+  ],
+  "phew": [
+   346,
+   132
+  ],
+  "wave": [
+   342,
+   111
+  ]
+ },
+ "ps": 0.5,
+ "psSit": 0.32,
+ "sitX": 180,
+ "sitFoot": 742,
+ "ringUp": 40,
+ "crowd": {
+  "stand": {
+   "man": {
+    "imgs": [
+     "stand_man_n.png",
+     "stand_man_s.png",
+     "stand_man_c.png"
+    ],
+    "ar": 0.4921,
+    "px": [
+     311,
+     632
+    ],
+    "fist": [
+     [
+      57.7,
+      32
+     ],
+     [
+      57.8,
+      31
+     ],
+     [
+      57.5,
+      32
+     ]
+    ]
+   },
+   "gal": {
+    "imgs": [
+     "stand_gal_n.png",
+     "stand_gal_s.png",
+     "stand_gal_c.png"
+    ],
+    "ar": 0.4561,
+    "px": [
+     286,
+     627
+    ],
+    "fist": [
+     [
+      43.3,
+      34
+     ],
+     [
+      42.7,
+      34
+     ],
+     [
+      42.9,
+      34
+     ]
+    ]
+   }
+  },
+  "seat": {
+   "phone": {
+    "imgs": [
+     "seat_phone_0.png",
+     "seat_phone_1.png"
+    ],
+    "ar": 0.4332,
+    "px": [
+     282,
+     651
+    ]
+   },
+   "mom": {
+    "imgs": [
+     "seat_mom_0.png",
+     "seat_mom_1.png"
+    ],
+    "ar": 0.5197,
+    "px": [
+     329,
+     633
+    ]
+   }
+  }
+ }
+}

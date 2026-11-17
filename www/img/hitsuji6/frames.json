@@ -1,0 +1,75 @@
+{
+ "w": 900,
+ "h": 820,
+ "foot": 800,
+ "cx": 450,
+ "frames": {
+  "musubi": [
+   "w1",
+   "w2",
+   "w3",
+   "w4",
+   "ready",
+   "push",
+   "lift",
+   "bye",
+   "hug",
+   "miss",
+   "sleep",
+   "drowsy"
+  ]
+ },
+ "crop": {
+  "musubi": [
+   239,
+   55,
+   570,
+   748
+  ]
+ },
+ "figH": {
+  "musubi": 783
+ },
+ "scale": {
+  "musubi_w1": 0.95,
+  "musubi_w2": 0.95,
+  "musubi_w3": 0.95,
+  "musubi_w4": 0.95,
+  "musubi_ready": 0.95,
+  "musubi_push": 0.95,
+  "musubi_lift": 0.95,
+  "musubi_bye": 0.95,
+  "musubi_hug": 0.95,
+  "musubi_miss": 0.95,
+  "musubi_sleep": 0.95,
+  "musubi_drowsy": 0.95
+ },
+ "dx": {
+  "w1": 0.0,
+  "w2": -2.6,
+  "w3": -11.4,
+  "w4": -44.3,
+  "ready": -71.9,
+  "push": -110.0,
+  "lift": -18.2,
+  "bye": -24.2,
+  "hug": -29.3,
+  "miss": 3.5
+ },
+ "hand": {
+  "push": [
+   156,
+   445
+  ],
+  "lift": [
+   459,
+   118
+  ]
+ },
+ "ms": 0.4,
+ "mx": 292,
+ "mfoot": 738,
+ "ground": 748,
+ "sheepW": 160,
+ "hill": 440
+}

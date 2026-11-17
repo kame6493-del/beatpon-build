@@ -1,0 +1,93 @@
+{
+ "w": 900,
+ "h": 780,
+ "foot": 760,
+ "cx": 450,
+ "stand": {
+  "hibiki": 686,
+  "tanuki": 561
+ },
+ "frames": {
+  "hibiki": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "ready",
+   "hit",
+   "mid",
+   "hit2",
+   "r1",
+   "miss",
+   "m3",
+   "finale",
+   "w1",
+   "w2",
+   "w3",
+   "w4"
+  ],
+  "tanuki": [
+   "wait",
+   "ready",
+   "hit",
+   "r1",
+   "g2",
+   "laugh",
+   "sleepy",
+   "wow",
+   "w1",
+   "w2",
+   "w3",
+   "w4"
+  ]
+ },
+ "sheets": {
+  "hibiki_hit4.png": {
+   "fit": 1.0,
+   "iou": 0.855
+  },
+  "hibiki_after4.png": {
+   "fit": 1.02,
+   "iou": 0.9
+  },
+  "tanuki4b.png": {
+   "fit": 1.01,
+   "iou": 0.966
+  }
+ },
+ "pals": [
+  "oji_w1",
+  "oji_w2",
+  "girl_w1",
+  "girl_w2",
+  "ani_w1",
+  "ani_w2"
+ ],
+ "props": {
+  "tower": [
+   237,
+   634
+  ],
+  "gate": [
+   404,
+   477
+  ],
+  "torii": [
+   521,
+   471
+  ],
+  "cat": [
+   288,
+   298
+  ],
+  "pole": [
+   260,
+   978
+  ],
+  "pine": [
+   311,
+   978
+  ]
+ },
+ "palWave": true
+}

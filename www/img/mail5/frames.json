@@ -1,0 +1,106 @@
+{
+ "w": 900,
+ "h": 780,
+ "foot": 760,
+ "cx": 450,
+ "frames": {
+  "yoi": [
+   "wait",
+   "nori",
+   "ready",
+   "stamp",
+   "tready",
+   "throw",
+   "charge",
+   "miss",
+   "groove1",
+   "groove2",
+   "clap",
+   "cheer"
+  ],
+  "post": [
+   "wait",
+   "puff",
+   "spit",
+   "joy"
+  ]
+ },
+ "hat": {
+  "wait": [
+   450,
+   78
+  ],
+  "nori": [
+   450,
+   74
+  ],
+  "ready": [
+   450,
+   78
+  ],
+  "stamp": [
+   450,
+   101
+  ],
+  "tready": [
+   450,
+   78
+  ],
+  "throw": [
+   450,
+   78
+  ],
+  "charge": [
+   450,
+   71
+  ],
+  "miss": [
+   450,
+   71
+  ],
+  "groove1": [
+   450,
+   85
+  ],
+  "groove2": [
+   450,
+   75
+  ],
+  "clap": [
+   450,
+   75
+  ],
+  "cheer": [
+   450,
+   75
+  ]
+ },
+ "crop": {
+  "post": [
+   200,
+   110,
+   501,
+   653
+  ],
+  "yoi": [
+   247,
+   68,
+   448,
+   572
+  ]
+ },
+ "hq": [
+  "wait",
+  "nori",
+  "ready",
+  "stamp",
+  "tready",
+  "throw",
+  "charge",
+  "miss",
+  "groove1",
+  "groove2",
+  "clap",
+  "cheer"
+ ]
+}

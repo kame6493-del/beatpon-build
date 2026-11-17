@@ -1,0 +1,109 @@
+{
+ "parts": {
+  "h_plain": {
+   "w": 355,
+   "h": 656,
+   "sheet": "houses_A.png",
+   "lit": 37375
+  },
+  "h_snow": {
+   "w": 354,
+   "h": 657,
+   "sheet": "houses_A.png",
+   "lit": 30488
+  },
+  "h_hanten": {
+   "w": 353,
+   "h": 656,
+   "sheet": "houses_A.png",
+   "lit": 20557
+  },
+  "h_stove": {
+   "w": 354,
+   "h": 657,
+   "sheet": "houses_A.png",
+   "lit": 41040
+  },
+  "h_open": {
+   "w": 354,
+   "h": 654,
+   "sheet": "houses_B.png",
+   "lit": 37446
+  },
+  "h_shut": {
+   "w": 352,
+   "h": 653,
+   "sheet": "houses_B.png",
+   "lit": 16970
+  },
+  "h_cat": {
+   "w": 353,
+   "h": 718,
+   "sheet": "houses_B.png",
+   "lit": 41566
+  },
+  "h_kitchen": {
+   "w": 353,
+   "h": 653,
+   "sheet": "houses_B.png",
+   "lit": 40137
+  },
+  "h_lock": {
+   "w": 473,
+   "h": 705,
+   "sheet": "houses_C.png",
+   "lit": 34555
+  },
+  "h_plain2": {
+   "w": 447,
+   "h": 705,
+   "sheet": "houses_C.png",
+   "lit": 52213
+  },
+  "h_plain3": {
+   "w": 459,
+   "h": 705,
+   "sheet": "houses_C.png",
+   "lit": 44076
+  },
+  "s_yaoya": {
+   "w": 360,
+   "h": 671,
+   "sheet": "shops.png",
+   "lit": 33168
+  },
+  "s_tofu": {
+   "w": 359,
+   "h": 671,
+   "sheet": "shops.png",
+   "lit": 54050
+  },
+  "s_dagashi": {
+   "w": 355,
+   "h": 671,
+   "sheet": "shops.png",
+   "lit": 38834
+  },
+  "s_tea": {
+   "w": 364,
+   "h": 671,
+   "sheet": "shops.png",
+   "lit": 35605
+  },
+  "shrine": {
+   "w": 1536,
+   "h": 587,
+   "sheet": "shrine.png",
+   "lit": 38784
+  }
+ },
+ "sky": {
+  "w": 2340,
+  "h": 98,
+  "bottom": "#001875"
+ },
+ "road": {
+  "w": 548,
+  "h": 227
+ }
+}
