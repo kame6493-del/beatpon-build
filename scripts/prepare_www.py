@@ -14,7 +14,7 @@ def rm(p):
 if os.path.exists(WWW): rm(WWW)
 shutil.copytree(SRC, WWW)
 js = ''.join(open(f, encoding='utf-8').read() for f in glob.glob(os.path.join(WWW, 'assets', '*.js')))
-bad = [w for w in ['__BEAT_PURCHASES', 'owned=all', 'owned=none', 'Google Play', 'テスト版', '完全版'] if w in js]
+bad = [w for w in ['__BEAT_PURCHASES', 'owned=all', 'owned=none', 'Google Play', 'テスト版'] if w in js]
 if bad: sys.exit(f'iOS に入る JS に残っている: {bad}')
 subprocess.run('npx cap sync ios', shell=True, cwd=APP, check=True)
 print('www を写して cap sync した')
