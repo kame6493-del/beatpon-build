@@ -1,0 +1,16 @@
+{
+  "name": "beatpon-ios",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ビートぽん! iOS ビルド用(正本は Downloads/リズムゲーム_wt_all1111。www は npm run build:release の dist_release)",
+  "dependencies": {
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.6.0",
+    "@capacitor/haptics": "^8.0.2",
+    "@revenuecat/purchases-capacitor": "^13.8.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.0",
+    "@capacitor/ios": "^8.6.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "appId": "jp.beatpon.app",
+  "appName": "ビートぽん!",
+  "webDir": "www",
+  "backgroundColor": "#fae1fd",
+  "ios": {
+    "contentInset": "never"
+  }
+}
