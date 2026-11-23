@@ -7,4 +7,4 @@
 3. iOS の設定を直したい時は `python -I scripts/ios_setup.py`(アイコン・縦向き・iPhone だけ・版 1.0)
 4. GitHub のリポジトリへ push して `gh workflow run ios-testflight.yml`(シークレット4つは らくがき運動会と同じ物。ios_release/set_secrets_rakugaki.sh の形)
 
-まだやっていない事: App Store Connect のアプリの枠(jp.beatpon.app)が無い(作るのは持ち主の承認が要る)。枠ができるまで TestFlight には上げられない。GitHub のリポジトリは kame6493-del/beatpon-build(非公開、11/17)。
+11/23: iOS 1.0 の提出の用意。中身は all1111 8f5cf3b7 を git archive した Downloads/リズムゲーム_build_ios_1123 の dist_release(`python -I scripts/prepare_www.py <dist_release>`)。殻の雛形の名残を消した(製品名 App→BeatPon・起動画面をタイトルの黄色とロゴに・AppDelegate の雛形のコメントを削除・開発の地域 ja・PrivacyInfo.xcprivacy)。ASC の app id 6835766594。
