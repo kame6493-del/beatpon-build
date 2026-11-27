@@ -1,7 +1,7 @@
 # ビートぽん! の iOS 側だけの設定(何度流してもよい。11/17 作成、11/23 雛形の名残を消す直しを足した)。python -I scripts/ios_setup.py
 # - アイコン 1024: Play と同じ絵(リズムゲーム_wt_beta3/android_assets/icon_1024.png)
 # - 起動画面: タイトル画面と同じ黄色(--sun #ffd23f)にゲームのロゴ(public/img/ui/logo.png)。起動からタイトルへ色が切れ目なくつながる
-# - Info.plist: 表示名・日本語/英語・縦向き・暗号化申告。権限の説明文は使わないので置かない
+# - Info.plist: 表示名・日本語/英語・縦向き・暗号化申告。権限の説明文は写真への保存(共有シートの「画像を保存」)だけ置く(11/27)
 # - Xcode: 製品名を App から BeatPon に(実行ファイル・モジュール名)、開発の地域を ja、iPhone だけ、版 1.0
 # - PrivacyInfo.xcprivacy(アプリの宣言: 追跡なし。RevenueCat の匿名の ID と購入の記録を、紐づけずアプリの機能のためだけに)を Resources に入れる
 from PIL import Image
@@ -36,7 +36,10 @@ d.pop('UISupportedInterfaceOrientations~ipad', None)
 d['UIRequiresFullScreen'] = True
 d['ITSAppUsesNonExemptEncryption'] = False
 d['UIRequiredDeviceCapabilities'] = ['arm64']
-for k in [k for k in d if k.endswith('UsageDescription')]: d.pop(k)
+# 11/27: 結果の絵の共有シート(@capacitor/share)の「画像を保存」は NSPhotoLibraryAddUsageDescription が無いと落ちる。これだけ残し、他の権限の説明文は消す
+PHOTO_ADD = '結果の画像を写真に保存するために使います。'
+for k in [k for k in d if k.endswith('UsageDescription') and k != 'NSPhotoLibraryAddUsageDescription']: d.pop(k)
+d['NSPhotoLibraryAddUsageDescription'] = PHOTO_ADD
 plistlib.dump(d, open(pl, 'wb'))
 pb = os.path.join(IOS, 'App.xcodeproj', 'project.pbxproj')
 s = open(pb, encoding='utf-8').read()
